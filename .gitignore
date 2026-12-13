@@ -1,0 +1,18 @@
+.env
+.streamlit/secrets.toml
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+data/
+logs/
+
+# React (web/)
+web/node_modules/
+web/dist/
+web/.env
+web/.env.*
